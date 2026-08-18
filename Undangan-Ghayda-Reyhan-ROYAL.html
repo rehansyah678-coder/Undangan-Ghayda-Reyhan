@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4ccd9">
+<title>Ghayda & Reyhan — Royal Wedding</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500&family=Great+Vibes&display=swap');
+:root{--pink:#f7d9e3;--deep:#7b3d53;--gold:#c6a15a;--cream:#fffaf8;--ink:#65414e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}body.lock{overflow:hidden}
+#veil{position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#fff 0,#f9e0e8 75%);display:grid;place-items:center;transition:1s}
+#veil.hide{opacity:0;pointer-events:none}.door{width:min(90%,460px);padding:45px 25px;text-align:center;border:2px solid var(--gold);border-radius:32px;background:#fffdfcf2;box-shadow:0 30px 100px #6f3b4d28;animation:float 3s ease-in-out infinite}
+.crown{font-size:46px;color:var(--gold);animation:shine 2.4s infinite}.eyebrow{text-transform:uppercase;letter-spacing:5px;font-size:10px;color:#9c6276}.script{font:400 74px/0.9 "Great Vibes",cursive;color:var(--deep);margin:17px 0}.date{font:500 22px "Cormorant Garamond",serif}.open{margin-top:24px;border:0;border-radius:999px;background:var(--deep);color:#fff;padding:14px 31px;cursor:pointer;box-shadow:0 12px 28px #713c5033}
+section{padding:82px 20px;position:relative;overflow:hidden}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;background:linear-gradient(#fffaf8,#f9e4ea)}.wrap{max-width:980px;margin:auto;width:100%}.tiny{text-transform:uppercase;letter-spacing:5px;font-size:10px;color:#9a6276}.goldline{height:1px;width:110px;background:var(--gold);margin:16px auto}.hero .script{font-size:88px}.when{font:500 23px "Cormorant Garamond",serif}.mainphoto{display:block;width:min(620px,92vw);aspect-ratio:4/5;object-fit:cover;margin:30px auto 0;border:9px solid #fff;border-radius:42% 42% 26% 26%;outline:1px solid var(--gold);box-shadow:0 25px 70px #713c5028}
+.paper{background:#fff}.orn{color:var(--gold);font-size:26px;text-align:center}.intro{text-align:center;max-width:780px;margin:auto}.title{font:600 40px "Cormorant Garamond",serif;color:var(--deep);text-align:center;margin:9px 0 16px}.intro p,.story p{font:500 21px/1.65 "Cormorant Garamond",serif}
+.couples{max-width:900px;margin:34px auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}.person{display:flex;align-items:center;gap:17px;padding:22px;border:1px solid #e5c3ce;border-radius:30px;background:linear-gradient(145deg,#fff,#fff2f6);box-shadow:0 16px 42px #713c5010}.frame{width:112px;height:112px;flex:0 0 112px;border:2px solid var(--gold);padding:7px;border-radius:50%;background:#fff;position:relative}.frame:after{content:"";position:absolute;inset:-7px;border:1px solid #e8c6d0;border-radius:50%}.frame img{width:100%;height:100%;object-fit:cover;border-radius:50%}.person h3{font:600 32px "Cormorant Garamond",serif;color:var(--deep);margin:0 0 5px}.person p{font-size:12px;line-height:1.5;margin:0}
+.details{background:linear-gradient(#fff2f6,#fff);text-align:center}.grid{max-width:850px;margin:30px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.detail{padding:24px 10px;border:1px solid #e5c3ce;border-radius:24px;background:#fff}.detail b{display:block;font:600 26px "Cormorant Garamond",serif;color:var(--deep);margin-bottom:5px}.detail span{font-size:12px}.address{max-width:650px;margin:auto;padding:18px;border-top:1px solid #e7d0d7;border-bottom:1px solid #e7d0d7;font:500 20px "Cormorant Garamond",serif}
+.story{max-width:760px;margin:auto;text-align:center}.quote{font-size:52px;color:#d29aae}.closing{min-height:70vh;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 15%,#fff,#f5d4df)}.closing h2{font:400 70px "Great Vibes",cursive;color:var(--deep);margin:8px 0}.closing p{max-width:700px;margin:auto;font:500 22px/1.6 "Cormorant Garamond",serif}
+.musicbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;width:min(92%,540px);display:flex;align-items:center;gap:12px;padding:10px 16px;border:1px solid #d7b476;border-radius:999px;background:#fffdfcf2;box-shadow:0 12px 35px #713c5025;opacity:0;pointer-events:none;transition:.5s}.musicbar.on{opacity:1;pointer-events:auto}.disc{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}.musictext{font-size:11px;flex:1}.musicbtn{border:0;background:var(--deep);color:white;width:36px;height:36px;border-radius:50%;cursor:pointer}
+.royal-bg{position:absolute;inset:auto 0 0;height:300px;background:url('assets/royal-art.png') center bottom/cover no-repeat;opacity:.12;pointer-events:none}
+.foot{text-align:center;padding:18px;font-size:10px;letter-spacing:3px;color:#976477}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes shine{50%{filter:drop-shadow(0 0 12px #e3c16f)}}
+@media(max-width:700px){.script,.hero .script{font-size:66px}.couples{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.person{padding:17px}.frame{width:95px;height:95px;flex-basis:95px}.title{font-size:34px}.musicbar{bottom:10px}}
+</style>
+</head>
+<body class="lock">
+<div id="veil"><div class="door"><div class="crown">♕</div><div class="eyebrow">The Royal Wedding</div><div class="script">Ghayda & Reyhan</div><div class="date">18 September 2026</div><button class="open" id="open">Buka Undangan ♡</button><div style="font-size:11px;color:#956273;margin-top:14px">♫ Dua Insan — Ify Alyssa</div></div></div>
+<audio id="audio" loop preload="auto" playsinline><source src="assets/dua-insan-ify-alyssa.mp3" type="audio/mpeg"></audio>
+
+<section class="hero"><div class="wrap"><div class="tiny">Dengan penuh cinta</div><div class="goldline"></div><div class="orn">♕</div><div class="script">Ghayda & Reyhan</div><div class="when">Jumat • 18 September 2026 • 10.00 WITA</div><img class="mainphoto" src="assets/couple.jpeg" alt="Ghayda dan Reyhan"></div></section>
+<section class="paper"><div class="intro"><div class="orn">❦</div><div class="title">Assalamu'alaikum Warahmatullahi Wabarakatuh</div><p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara akad nikah kami.</p></div>
+<div class="couples"><div class="person"><div class="frame"><img src="assets/ghayda.jpeg"></div><div><h3>Ghayda</h3><p>Putri pertama<br>Inayah Saleh & Abdul Khabir</p></div></div><div class="person"><div class="frame"><img src="assets/reyhan.jpeg"></div><div><h3>Reyhan</h3><p>Putra pertama<br>Herlia & Suriansyah</p></div></div></div></section>
+<section class="details"><div class="orn">♕</div><div class="title">Akad Nikah</div><div class="grid"><div class="detail"><b>Jumat</b><span>18 September 2026</span></div><div class="detail"><b>10.00 WITA</b><span>Waktu pelaksanaan</span></div><div class="detail"><b>Kediaman Mempelai Wanita</b><span>Tempat acara</span></div></div><div class="address">Jalan Sultan Adam RT 3 Nomor 28A</div></section>
+<section class="paper"><div class="story"><div class="quote">“</div><div class="title">Love Story</div><p>Berawal dari sebuah perkenalan sederhana, perjalanan kami berlanjut dalam jeda dan jarak. Di antara ruang dan rindu yang tertahan, kami belajar untuk saling percaya, menguatkan, dan tumbuh bersama. Kini, kami mantap menyatukan langkah untuk mengarungi masa depan tanpa ada lagi jarak di antara kami.</p></div><div class="royal-bg"></div></section>
+<section class="closing"><div><div class="orn">❦</div><h2>See You There!</h2><p>Datang ya guys! Kehadiran dan doa restu kalian adalah kado terbaik buat mengawali babak baru perjalanan kita. Can't wait to see you all!</p><div class="goldline"></div><div class="tiny">Ghayda & Reyhan • 18.09.2026</div></div></section>
+<div class="foot">MADE WITH LOVE ♡</div>
+<div class="musicbar" id="musicbar"><img class="disc" src="assets/couple.jpeg"><div class="musictext"><b>Dua Insan</b><br>Ify Alyssa</div><button class="musicbtn" id="musicbtn">Ⅱ</button></div>
+<script>
+const veil=document.getElementById('veil'),open=document.getElementById('open'),audio=document.getElementById('audio'),bar=document.getElementById('musicbar'),mb=document.getElementById('musicbtn');
+open.onclick=async()=>{veil.classList.add('hide');document.body.classList.remove('lock');bar.classList.add('on');try{await audio.play()}catch(e){}};
+mb.onclick=()=>{if(audio.paused){audio.play();mb.textContent='Ⅱ'}else{audio.pause();mb.textContent='▶'}};
+</script>
+</body></html>
